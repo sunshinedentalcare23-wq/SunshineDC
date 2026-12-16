@@ -90,7 +90,8 @@ export default function Contact({ prefillService = '', onPrefillConsumed }) {
     }
     setBusy(true)
     setError('')
-    const data = new FormData(e.currentTarget)
+    const form = e.currentTarget
+    const data = new FormData(form)
     const payload = {
       source: 'contact-form',
       name: String(data.get('name') || ''),
@@ -105,9 +106,7 @@ export default function Contact({ prefillService = '', onPrefillConsumed }) {
       await submitAppointment(payload)
       setSent(true)
       setService('')
-      e.currentTarget.reset()
-      const msg = `Hi ${clinic.clinicName}! Appointment request:\nName: ${payload.name}\nPhone: ${payload.phone}\nService: ${payload.service}\nDate: ${payload.date}${payload.message ? `\nNote: ${payload.message}` : ''}`
-      window.open(`${clinic.whatsappUrl}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener')
+      form.reset()
     } catch (err) {
       console.warn(err)
       setError('Could not send request. Please try WhatsApp or call us.')
@@ -211,7 +210,7 @@ export default function Contact({ prefillService = '', onPrefillConsumed }) {
                 fontSize: '0.9rem',
               }}
             >
-              Thanks! Request saved — our team will contact you. WhatsApp opening to confirm.
+              Thanks! Request saved — our team will contact you.
             </p>
           )}
           {error && (
