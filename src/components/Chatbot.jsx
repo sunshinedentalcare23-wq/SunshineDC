@@ -63,6 +63,23 @@ export default function Chatbot({ open, setOpen, pendingPrompt, onPromptConsumed
 
   return (
     <>
+      {!open && (
+        <a
+          className="chat-whatsapp"
+          href={`${clinic.whatsappUrl}?text=${encodeURIComponent(
+            `Hi ${clinic.clinicName}! I'd like to book or ask about a dental service.`,
+          )}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Chat on WhatsApp"
+        >
+          <span className="chat-whatsapp-icon" aria-hidden>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M12.04 2a9.8 9.8 0 0 0-8.5 14.7L2.2 22l5.48-1.43A9.82 9.82 0 1 0 12.04 2zm0 17.96c-1.5 0-2.96-.4-4.23-1.16l-.3-.18-3.25.85.87-3.17-.2-.32A8.05 8.05 0 1 1 12.04 19.96zm4.42-6.02c-.24-.12-1.43-.7-1.65-.79-.22-.08-.38-.12-.54.12-.16.24-.62.79-.76.95-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.02-.37.1-.49.11-.1.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.47-.4-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.1 3.62.57.25 1.02.39 1.37.5.58.18 1.1.16 1.52.1.46-.07 1.43-.58 1.63-1.15.2-.56.2-1.05.14-1.15-.06-.1-.22-.16-.46-.28z" />
+            </svg>
+          </span>
+        </a>
+      )}
       <button
         type="button"
         className="chat-launcher"

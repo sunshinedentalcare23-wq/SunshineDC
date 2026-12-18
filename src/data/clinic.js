@@ -8,16 +8,16 @@ export const clinic = {
   assistantName: 'Sunshine Assistant',
   doctor: {
     name: 'Dr. Rahul M. Andani',
-    title: 'Dental Surgeon · B.D.S. (UK), R.D.S. (Pak)',
+    title: 'BDS - Dental Surgeon · Former Lecturer',
     specialization: 'Endodontics · Implant · Orthodontics',
     experience: 'Since 2017',
     credentials: [
       { short: 'B.D.S.', label: 'Bachelor of Dental Surgery (UK)' },
       { short: 'R.D.S.', label: 'Registered Dental Surgeon (Pak)' },
-      { short: 'FJDC', label: 'Lecturer — Fatima Jinnah Dental College' },
+      { short: 'FJDC', label: 'Former Lecturer — Fatima Jinnah Dental College' },
     ],
     focus: ['Endodontics', 'C-Implant', 'C-Ortho'],
-    bio: 'As a Bachelor of Dental Surgery (UK) and Registered Dental Surgeon (Pak), Dr. Rahul M. Andani brings clinic-grade precision to everyday family dentistry. A lecturer at Fatima Jinnah Dental College, he focuses on endodontics, implants and orthodontics — pairing clear explanations with calm, pain-aware care at Sunshine Dental Care in Clifton.',
+    bio: 'As a Bachelor of Dental Surgery (UK) and Registered Dental Surgeon (Pak), Dr. Rahul M. Andani brings clinic-grade precision to everyday family dentistry. A former lecturer at Fatima Jinnah Dental College, he focuses on endodontics, implants and orthodontics — pairing clear explanations with calm, pain-aware care at Sunshine Dental Care in Clifton.',
     rating: '4.9',
     reviews: '26',
     image: '/images/dentist_pic.webp',
@@ -52,8 +52,9 @@ export const clinic = {
     short: 'Mon–Sat: 10AM – 9PM',
   },
   social: {
-    facebook: 'https://facebook.com',
-    instagram: 'https://instagram.com',
+    facebook: 'https://www.facebook.com/share/1E8MvPDSqz/',
+    instagram: 'https://www.instagram.com/sunshine.dentalcare95?knvt=MWViNXNrM29wejdlNA==',
+    tiktok: 'https://www.tiktok.com/@drrahullohana?_r=1&_t=ZS-9CHQQXEvClB',
   },
   /** Highlights pulled from Google review topics */
   mapHighlights: [
@@ -205,6 +206,28 @@ export const clinic = {
       image: '/images/services/Braces.webp',
     },
     {
+      id: 'implant',
+      name: 'Dental Implant',
+      price: 'Rs. 150K – 300K',
+      note: 'A fixed replacement for a missing tooth. Flexible / slow payment options are available after assessment.',
+      detail:
+        'A titanium implant is placed in the bone, then topped with a custom crown — a fixed replacement that looks and feels like a natural tooth. Payment plans discussed after assessment.',
+      includes: ['Bone assessment', 'Implant placement', 'Custom crown finish'],
+      icon: 'implant',
+      image: '/images/services/Dental-Implant.webp',
+    },
+    {
+      id: 'home-visit',
+      name: 'Home Dental Visit',
+      price: 'On request',
+      note: 'Professional dental care at your doorstep in Karachi — ideal if you cannot visit the clinic.',
+      detail:
+        'We bring portable equipment and clinic-grade care to your home for check-ups and suitable treatments. Perfect for elderly patients, kids, mobility limits, or busy schedules. Availability confirmed after a short call.',
+      includes: ['At-home check-up', 'Portable equipment', 'Safe & hygienic setup'],
+      icon: 'home',
+      image: '/images/clinic/Competent-dentist.webp',
+    },
+    {
       id: 'rct',
       name: 'Root Canal (RCT)',
       price: 'Rs. 15,000',
@@ -236,28 +259,6 @@ export const clinic = {
       includes: ['Metal-free zirconia', 'Natural shade match', 'Strong daily wear'],
       icon: 'crown',
       image: '/images/services/Crown-Zirconia.webp',
-    },
-    {
-      id: 'implant',
-      name: 'Dental Implant',
-      price: 'Rs. 150K – 300K',
-      note: 'A fixed replacement for a missing tooth. Flexible / slow payment options are available after assessment.',
-      detail:
-        'A titanium implant is placed in the bone, then topped with a custom crown — a fixed replacement that looks and feels like a natural tooth. Payment plans discussed after assessment.',
-      includes: ['Bone assessment', 'Implant placement', 'Custom crown finish'],
-      icon: 'implant',
-      image: '/images/services/Dental-Implant.webp',
-    },
-    {
-      id: 'home-visit',
-      name: 'Home Dental Visit',
-      price: 'On request',
-      note: 'Professional dental care at your doorstep in Karachi — ideal if you cannot visit the clinic.',
-      detail:
-        'We bring portable equipment and clinic-grade care to your home for check-ups and suitable treatments. Perfect for elderly patients, kids, mobility limits, or busy schedules. Availability confirmed after a short call.',
-      includes: ['At-home check-up', 'Portable equipment', 'Safe & hygienic setup'],
-      icon: 'home',
-      image: '/images/clinic/Competent-dentist.webp',
     },
   ],
   /** Home dental service highlight (patients who cannot visit clinic) */

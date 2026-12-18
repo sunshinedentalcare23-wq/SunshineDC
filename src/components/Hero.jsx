@@ -36,13 +36,13 @@ export default function Hero({ onPickService }) {
 
       <div className="hero-inner">
         <div className="hero-copy">
-          <p className="hero-kicker">Brightening Smiles, Every Day</p>
+          <p className="hero-kicker">Trusted Dental Care in Clifton</p>
           <h1>
-            <span className="hero-title-dark">Sunshine</span>
-            <span className="hero-title-light">Dental Care</span>
+            <span className="hero-title-dark">Bright Smiles,</span>
+            <span className="hero-title-light">Healthy Lives</span>
           </h1>
           <p className="hero-summary">
-            Family-friendly dentistry in Clifton – clear prices, gentle care.
+            Our vision is simple: To create confident smiles that light up lives.
           </p>
 
           <div className="hero-actions">

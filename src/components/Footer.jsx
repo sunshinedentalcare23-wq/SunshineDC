@@ -69,6 +69,11 @@ export default function Footer({ onOpenPrivacy, onOpenTerms }) {
                     <path d="M16.5 3h-9A4.5 4.5 0 0 0 3 7.5v9A4.5 4.5 0 0 0 7.5 21h9a4.5 4.5 0 0 0 4.5-4.5v-9A4.5 4.5 0 0 0 16.5 3zm3 13.5a3 3 0 0 1-3 3h-9a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3h9a3 3 0 0 1 3 3v9z" />
                   </svg>
                 </a>
+                <a href={clinic.social.tiktok} target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden>
+                    <path d="M16.7 3c.2 1.5 1 2.8 2.2 3.7.7.5 1.5.8 2.4.9v3.1a8.7 8.7 0 0 1-4.6-1.4v6.1a6 6 0 1 1-5.2-5.9v3.2a2.9 2.9 0 1 0 2.1 2.8V3h3.1z" />
+                  </svg>
+                </a>
               </div>
             </div>
             <div className="footer-links">
