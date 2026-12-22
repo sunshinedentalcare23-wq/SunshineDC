@@ -3,11 +3,16 @@ import { ArrowRight, Check, ChevronDown, Clock, MapPin, Phone } from 'lucide-rea
 import { submitAppointment } from '../utils/submitAppointment'
 import { clinic } from '../data/clinic'
 
-function ServicePicker({ value, onChange, required }) {
+const serviceOptions = [
+  ...clinic.services,
+  { id: 'consultation', name: 'Consultation', price: clinic.consultationFee },
+]
+
+function ServicePicker({ value, onChange }) {
   const [open, setOpen] = useState(false)
   const wrapRef = useRef(null)
   const listId = useId()
-  const selected = clinic.services.find((s) => s.name === value)
+  const selected = serviceOptions.find((s) => s.name === value)
 
   useEffect(() => {
     if (!open) return
@@ -41,7 +46,7 @@ function ServicePicker({ value, onChange, required }) {
       </button>
       {open && (
         <ul id={listId} className="service-picker-menu" role="listbox">
-          {clinic.services.map((s) => {
+          {serviceOptions.map((s) => {
             const active = s.name === value
             return (
               <li key={s.id} role="option" aria-selected={active}>
@@ -175,6 +180,10 @@ export default function Contact({ prefillService = '', onPrefillConsumed }) {
         </div>
 
         <form className="form-card" onSubmit={onSubmit}>
+          <p className="consultation-fee">
+            Consultation fee: <strong>{clinic.consultationFee}</strong>
+            <span> (separate from treatment costs)</span>
+          </p>
           <div className="form-group">
             <label htmlFor="name">Full Name</label>
             <input id="name" name="name" type="text" placeholder="Your name" required />
@@ -185,7 +194,7 @@ export default function Contact({ prefillService = '', onPrefillConsumed }) {
           </div>
           <div className="form-group">
             <label id="service-label">Select Service</label>
-            <ServicePicker value={service} onChange={setService} required />
+            <ServicePicker value={service} onChange={setService} />
           </div>
           <div className="form-group">
             <label htmlFor="date">Preferred Date</label>

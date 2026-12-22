@@ -94,6 +94,10 @@ export default function Services({ onBook }) {
             )
           })}
         </div>
+        <p className="services-fee-note">
+          Consultation fee: <strong>{clinic.consultationFee}</strong>
+          <span> — charged separately from treatment costs.</span>
+        </p>
       </div>
 
       <AnimatePresence>

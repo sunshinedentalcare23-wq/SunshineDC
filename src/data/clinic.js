@@ -6,6 +6,7 @@ export const clinic = {
   clinicName: 'Sunshine Dental Care & Surgery',
   /** Chat widget name */
   assistantName: 'Sunshine Assistant',
+  consultationFee: 'Rs. 2,500',
   doctor: {
     name: 'Dr. Rahul M. Andani',
     title: 'BDS - Dental Surgeon · Former Lecturer',
