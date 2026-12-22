@@ -6,6 +6,7 @@ const SERVICES = serviceNames
 export const DEFAULT_QUICK = [
   'Book Appointment',
   'Our Services',
+  'Consultation Fee',
   'Clinic Hours',
   'Location',
   'Emergency',
@@ -54,7 +55,7 @@ export function createChatEngine() {
           bookingStep = 'service'
           return {
             reply: 'Got it. Which treatment do you need?',
-            quick: [...SERVICES.slice(0, 6), 'Cancel booking'],
+            quick: [...SERVICES.slice(0, 6), 'Consultation', 'Cancel booking'],
           }
         }
 
@@ -122,6 +123,24 @@ export function createChatEngine() {
 
       if (
         match(cleaned, [
+          'consultation',
+          'consulting',
+          'consultant',
+          'consult fee',
+          'checkup fee',
+          'check-up fee',
+          'check up fee',
+        ])
+      ) {
+        return {
+          reply:
+            `The consultation fee is <strong>${clinic.consultationFee}</strong>, separate from treatment costs.<br/><br/>Would you like to book a visit?`,
+          quick: ['Book Appointment', 'Our Services', 'Talk to Dentist'],
+        }
+      }
+
+      if (
+        match(cleaned, [
           'service',
           'treatment',
           'offer',
@@ -143,6 +162,7 @@ export function createChatEngine() {
             clinic.services
               .map((s) => `• <strong>${s.name}</strong> — ${s.price}`)
               .join('<br/>') +
+            `<br/><br/>Consultation fee: <strong>${clinic.consultationFee}</strong> (separate from treatment costs).` +
             `<br/><br/>Want me to book one for you?`,
           quick: ['Book Appointment', 'Scaling', 'Root Canal (RCT)', 'Clinic Hours'],
         }
@@ -205,6 +225,7 @@ export function createChatEngine() {
             clinic.services
               .map((s) => `• ${s.name}: <strong>${s.price}</strong>`)
               .join('<br/>') +
+            `<br/>• Consultation: <strong>${clinic.consultationFee}</strong>` +
             `<br/><br/>Final quote after assessment. Book a visit with ${clinic.doctor.name}?`,
           quick: ['Book Appointment', 'Our Services', 'Talk to Dentist'],
         }

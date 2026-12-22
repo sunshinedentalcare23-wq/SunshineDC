@@ -89,19 +89,19 @@ export default function App() {
       </div>
 
       <ProcessBar />
-      <Services onBook={bookService} />
-      <HomeService onBook={bookService} />
-      <BeforeAfter />
-      <About />
-      <TrustFeature />
-      <WhyChoose />
-      <Insights />
-      <ClinicSpace />
-      <Faq />
       <Contact
         prefillService={prefillService}
         onPrefillConsumed={() => setPrefillService('')}
       />
+      <Services onBook={bookService} />
+      <About />
+      <ClinicSpace />
+      <HomeService onBook={bookService} />
+      <BeforeAfter />
+      <TrustFeature />
+      <WhyChoose />
+      <Insights />
+      <Faq />
       <Footer onOpenPrivacy={() => goTo('privacy')} onOpenTerms={() => goTo('terms')} />
 
       <Chatbot

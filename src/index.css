@@ -1186,6 +1186,18 @@ textarea {
   max-width: 48ch;
 }
 
+.services-fee-note {
+  margin-top: 1.5rem;
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+  text-align: center;
+}
+
+.services-fee-note strong,
+.consultation-fee strong {
+  color: var(--teal-dark);
+}
+
 .services-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -3143,6 +3155,15 @@ textarea {
   padding: 2rem;
   box-shadow: var(--shadow);
   border: 1px solid var(--line);
+}
+
+.consultation-fee {
+  margin-bottom: 1.25rem;
+  padding: 0.8rem 1rem;
+  border-radius: 14px;
+  background: var(--teal-soft);
+  color: var(--ink-muted);
+  font-size: 0.9rem;
 }
 
 .form-group {
